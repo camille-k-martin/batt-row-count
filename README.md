@@ -1,0 +1,1 @@
+Collects battery telemetry parquet paths from environment variables, counts rows per file, and writes deterministically sorted CSV rows.
